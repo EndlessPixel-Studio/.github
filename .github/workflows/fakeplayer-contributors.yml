@@ -1,0 +1,43 @@
+name: FakePlayer-CE Contributors
+
+# 每天从 FakePlayer-CE 的 contributors / stats/contributors API 生成头像墙与统计数据,
+# 提交到本仓库的 assets/fakeplayer-ce/, 供 README 与官网直接引用。
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fakeplayer-ce-contributors
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    name: Generate FakePlayer-CE contributors
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Generate contributors assets
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FAKEPLAYER_REPO: EndlessPixel-Studio/FakePlayer-CE
+        run: |
+          python3 -m py_compile .github/scripts/generate_fakeplayer_contributors.py
+          python3 .github/scripts/generate_fakeplayer_contributors.py
+
+      - name: Commit changes
+        run: |
+          if git diff --quiet -- assets/fakeplayer-ce; then
+            echo "贡献者数据无变化"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/fakeplayer-ce
+          git commit -m "chore(fakeplayer-ce): 每日更新贡献者数据"
+          git push
