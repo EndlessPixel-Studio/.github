@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-01T00:44:58+00:00",
+  "generated_at": "2027-01-01T00:48:35+00:00",
   "repo": "EndlessPixel-Studio/FakePlayer-CE",
   "source": "https://api.github.com/repos/EndlessPixel-Studio/FakePlayer-CE/contributors",
   "stats_source": "https://api.github.com/repos/EndlessPixel-Studio/FakePlayer-CE/stats/contributors",
   "stats_summary": {
     "authors": 20,
-    "total_commits": 1027,
-    "total_additions": 210636,
-    "total_deletions": 128091,
+    "total_commits": 1028,
+    "total_additions": 210656,
+    "total_deletions": 128708,
     "active_weeks": 57,
     "first_week": 1690070400,
     "last_week": 1798329600
@@ -351,9 +351,9 @@
     ],
     [
       1798329600,
-      31,
-      16837,
-      9672
+      32,
+      16857,
+      10289
     ]
   ],
   "stats_contributors": [
@@ -363,9 +363,9 @@
       "type": "User",
       "avatar_url": "https://avatars.githubusercontent.com/u/181631300?v=4",
       "html_url": "https://github.com/EndlessPixel",
-      "total": 558,
-      "additions": 134377,
-      "deletions": 85069,
+      "total": 559,
+      "additions": 134397,
+      "deletions": 85686,
       "active_weeks": 19,
       "first_week": 1781395200,
       "last_week": 1798329600,
@@ -480,9 +480,9 @@
         ],
         [
           1798329600,
-          19,
-          15648,
-          9321
+          20,
+          15668,
+          9938
         ]
       ]
     },
@@ -1322,22 +1322,22 @@
     "contributors": 20,
     "humans": 18,
     "bots": 2,
-    "total_contributions": 1027,
+    "total_contributions": 1028,
     "default_branch_contributors": 12,
     "stars": 68,
     "forks": 12,
     "open_issues": 2,
-    "commits_last_30d": 217,
+    "commits_last_30d": 218,
     "active_authors_last_30d": 7,
     "created_at": "2026-09-11T08:47:08Z",
-    "pushed_at": "2027-01-01T00:39:32Z",
+    "pushed_at": "2027-01-01T00:46:11Z",
     "default_branch": "master",
     "license": "Apache-2.0"
   },
   "recent_activity": [
     {
       "login": "EndlessPixel",
-      "commits": 128
+      "commits": 129
     },
     {
       "login": "MCForgeTitle123",
@@ -1365,6 +1365,14 @@
     }
   ],
   "recent_commits": [
+    {
+      "sha": "10d6678",
+      "login": "EndlessPixel",
+      "name": "EndlessPixel",
+      "date": "2027-01-01T00:46:09Z",
+      "message": "ci(contributors): 贡献者图表迁至组织 .github 仓库托管",
+      "html_url": "https://github.com/EndlessPixel-Studio/FakePlayer-CE/commit/10d6678e20f6f5a2720845954ad39deb18ec244c"
+    },
     {
       "sha": "353dad1",
       "login": "EndlessPixel",
@@ -1436,14 +1444,6 @@
       "date": "2026-12-31T23:53:14Z",
       "message": "ci(contributors): 数据更新后显式触发 Pages 部署",
       "html_url": "https://github.com/EndlessPixel-Studio/FakePlayer-CE/commit/6f222575b84dc036cc0a3a30ba5bf9799158aabf"
-    },
-    {
-      "sha": "ea15b9d",
-      "login": "github-actions[bot]",
-      "name": "github-actions[bot]",
-      "date": "2026-12-31T23:52:26Z",
-      "message": "chore(contributors): 每日更新贡献者数据",
-      "html_url": "https://github.com/EndlessPixel-Studio/FakePlayer-CE/commit/ea15b9d11afe6de5d7bb80e563c1f27f25a74b65"
     }
   ],
   "contributors": [
@@ -1455,13 +1455,13 @@
       "is_bot": false,
       "avatar_url": "https://avatars.githubusercontent.com/u/181631300?v=4",
       "html_url": "https://github.com/EndlessPixel",
-      "contributions": 558,
+      "contributions": 559,
       "default_branch_commits": 621,
-      "share_percent": 54.3,
-      "commits_last_30d": 128,
-      "stats_commits": 558,
-      "additions": 134377,
-      "deletions": 85069,
+      "share_percent": 54.4,
+      "commits_last_30d": 129,
+      "stats_commits": 559,
+      "additions": 134397,
+      "deletions": 85686,
       "active_weeks": 19
     },
     {
