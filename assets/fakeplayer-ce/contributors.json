@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-01T00:48:35+00:00",
+  "generated_at": "2027-01-01T11:02:04+00:00",
   "repo": "EndlessPixel-Studio/FakePlayer-CE",
   "source": "https://api.github.com/repos/EndlessPixel-Studio/FakePlayer-CE/contributors",
   "stats_source": "https://api.github.com/repos/EndlessPixel-Studio/FakePlayer-CE/stats/contributors",
   "stats_summary": {
     "authors": 20,
-    "total_commits": 1028,
-    "total_additions": 210656,
-    "total_deletions": 128708,
+    "total_commits": 1039,
+    "total_additions": 214746,
+    "total_deletions": 128891,
     "active_weeks": 57,
     "first_week": 1690070400,
     "last_week": 1798329600
@@ -351,9 +351,9 @@
     ],
     [
       1798329600,
-      32,
-      16857,
-      10289
+      43,
+      20947,
+      10472
     ]
   ],
   "stats_contributors": [
@@ -363,9 +363,9 @@
       "type": "User",
       "avatar_url": "https://avatars.githubusercontent.com/u/181631300?v=4",
       "html_url": "https://github.com/EndlessPixel",
-      "total": 559,
-      "additions": 134397,
-      "deletions": 85686,
+      "total": 561,
+      "additions": 134512,
+      "deletions": 85760,
       "active_weeks": 19,
       "first_week": 1781395200,
       "last_week": 1798329600,
@@ -480,9 +480,9 @@
         ],
         [
           1798329600,
-          20,
-          15668,
-          9938
+          22,
+          15783,
+          10012
         ]
       ]
     },
@@ -723,12 +723,12 @@
       "type": "User",
       "avatar_url": "https://avatars.githubusercontent.com/u/254048349?v=4",
       "html_url": "https://github.com/MCForgeTitle123",
-      "total": 52,
-      "additions": 10907,
-      "deletions": 2973,
-      "active_weeks": 9,
+      "total": 59,
+      "additions": 12969,
+      "deletions": 3040,
+      "active_weeks": 10,
       "first_week": 1788652800,
-      "last_week": 1797724800,
+      "last_week": 1798329600,
       "weeks": [
         [
           1788652800,
@@ -783,6 +783,12 @@
           17,
           5364,
           794
+        ],
+        [
+          1798329600,
+          7,
+          2062,
+          67
         ]
       ]
     },
@@ -942,9 +948,9 @@
       "type": "User",
       "avatar_url": "https://avatars.githubusercontent.com/u/167688912?v=4",
       "html_url": "https://github.com/lldxlzy",
-      "total": 22,
-      "additions": 19337,
-      "deletions": 15679,
+      "total": 24,
+      "additions": 21250,
+      "deletions": 15721,
       "active_weeks": 6,
       "first_week": 1792281600,
       "last_week": 1798329600,
@@ -981,9 +987,9 @@
         ],
         [
           1798329600,
-          1,
-          254,
-          40
+          3,
+          2167,
+          82
         ]
       ]
     },
@@ -1322,30 +1328,30 @@
     "contributors": 20,
     "humans": 18,
     "bots": 2,
-    "total_contributions": 1028,
+    "total_contributions": 1039,
     "default_branch_contributors": 12,
-    "stars": 68,
+    "stars": 69,
     "forks": 12,
-    "open_issues": 2,
-    "commits_last_30d": 218,
+    "open_issues": 5,
+    "commits_last_30d": 246,
     "active_authors_last_30d": 7,
     "created_at": "2026-09-11T08:47:08Z",
-    "pushed_at": "2027-01-01T00:46:11Z",
+    "pushed_at": "2027-01-01T09:16:19Z",
     "default_branch": "master",
     "license": "Apache-2.0"
   },
   "recent_activity": [
     {
       "login": "EndlessPixel",
-      "commits": 129
+      "commits": 148
     },
     {
       "login": "MCForgeTitle123",
-      "commits": 35
+      "commits": 42
     },
     {
       "login": "lldxlzy",
-      "commits": 18
+      "commits": 20
     },
     {
       "login": "github-actions[bot]",
@@ -1366,84 +1372,84 @@
   ],
   "recent_commits": [
     {
-      "sha": "10d6678",
+      "sha": "ad937d3",
       "login": "EndlessPixel",
       "name": "EndlessPixel",
-      "date": "2027-01-01T00:46:09Z",
-      "message": "ci(contributors): 贡献者图表迁至组织 .github 仓库托管",
-      "html_url": "https://github.com/EndlessPixel-Studio/FakePlayer-CE/commit/10d6678e20f6f5a2720845954ad39deb18ec244c"
+      "date": "2027-01-01T09:16:19Z",
+      "message": "Merge pull request #302 from lldxlzy/feat/http-events-sse",
+      "html_url": "https://github.com/EndlessPixel-Studio/FakePlayer-CE/commit/ad937d3932f8c75fbe2620c41bc806ce3abe36cc"
     },
     {
-      "sha": "353dad1",
+      "sha": "5116086",
       "login": "EndlessPixel",
       "name": "EndlessPixel",
-      "date": "2027-01-01T00:39:30Z",
-      "message": "docs: 贡献指南移除维护者直推 master 的权限说明",
-      "html_url": "https://github.com/EndlessPixel-Studio/FakePlayer-CE/commit/353dad16e610d21c21b7f40c987fc89d72cf31ef"
+      "date": "2027-01-01T09:14:11Z",
+      "message": "Merge branch 'master' into feat/http-events-sse",
+      "html_url": "https://github.com/EndlessPixel-Studio/FakePlayer-CE/commit/5116086fbf528129d6730547364ce609cd543c94"
     },
     {
-      "sha": "5551b73",
+      "sha": "7c3c15d",
       "login": "EndlessPixel",
       "name": "EndlessPixel",
-      "date": "2027-01-01T00:37:13Z",
-      "message": "docs: 贡献指南补充 master 分支保护规则",
-      "html_url": "https://github.com/EndlessPixel-Studio/FakePlayer-CE/commit/5551b731af4137e0fde15e16ac27145c56d15d33"
+      "date": "2027-01-01T09:14:00Z",
+      "message": "Merge pull request #300 from MCForgeTitle123/perf/config-updater-ancestor-lookup",
+      "html_url": "https://github.com/EndlessPixel-Studio/FakePlayer-CE/commit/7c3c15d5d9df63b30157fb6a47060ee6fa90b74b"
     },
     {
-      "sha": "ec736fa",
+      "sha": "2539d21",
       "login": "EndlessPixel",
       "name": "EndlessPixel",
-      "date": "2027-01-01T00:15:13Z",
-      "message": "ci(contributors): 贡献者数据改为发布到独立空分支",
-      "html_url": "https://github.com/EndlessPixel-Studio/FakePlayer-CE/commit/ec736faedc751a1fc1f076dae974519a2e2dccdb"
+      "date": "2027-01-01T09:12:14Z",
+      "message": "Merge branch 'master' into perf/config-updater-ancestor-lookup",
+      "html_url": "https://github.com/EndlessPixel-Studio/FakePlayer-CE/commit/2539d213f23df94f122dca6971af619170bce446"
     },
     {
-      "sha": "536e60b",
-      "login": "github-actions[bot]",
-      "name": "github-actions[bot]",
-      "date": "2027-01-01T00:02:19Z",
-      "message": "chore(contributors): 每日更新贡献者数据",
-      "html_url": "https://github.com/EndlessPixel-Studio/FakePlayer-CE/commit/536e60ba37850660adc16e213dc1d191103b7e20"
-    },
-    {
-      "sha": "e699707",
+      "sha": "567651c",
       "login": "EndlessPixel",
       "name": "EndlessPixel",
-      "date": "2027-01-01T00:01:52Z",
-      "message": "feat(contributors): 合并两个 API 的去重作者，统一按 20 人榜单展示",
-      "html_url": "https://github.com/EndlessPixel-Studio/FakePlayer-CE/commit/e699707540e6e42f5aad94c83dd1a3727ed5fae2"
+      "date": "2027-01-01T09:12:08Z",
+      "message": "Merge pull request #299 from MCForgeTitle123/fix/proxy-batch-pending-limit",
+      "html_url": "https://github.com/EndlessPixel-Studio/FakePlayer-CE/commit/567651cc3f53848f5ed1e19e021f0b6749e442b4"
     },
     {
-      "sha": "3873415",
-      "login": "github-actions[bot]",
-      "name": "github-actions[bot]",
-      "date": "2026-12-31T23:58:01Z",
-      "message": "chore(contributors): 每日更新贡献者数据",
-      "html_url": "https://github.com/EndlessPixel-Studio/FakePlayer-CE/commit/38734156d1ab7a61a4dd51ef5de19e8dd1ba0846"
-    },
-    {
-      "sha": "17d50f0",
+      "sha": "98e39c1",
       "login": "EndlessPixel",
       "name": "EndlessPixel",
-      "date": "2026-12-31T23:57:36Z",
-      "message": "feat(contributors): 加入 stats/contributors 代码变更与每周活跃数据",
-      "html_url": "https://github.com/EndlessPixel-Studio/FakePlayer-CE/commit/17d50f031f9951504aef18c177acf7cd3f445339"
+      "date": "2027-01-01T09:09:35Z",
+      "message": "Merge branch 'master' into fix/proxy-batch-pending-limit",
+      "html_url": "https://github.com/EndlessPixel-Studio/FakePlayer-CE/commit/98e39c12f024c2b70abaae40f200054b7bc0ca87"
     },
     {
-      "sha": "f136883",
-      "login": "github-actions[bot]",
-      "name": "github-actions[bot]",
-      "date": "2026-12-31T23:53:34Z",
-      "message": "chore(contributors): 每日更新贡献者数据",
-      "html_url": "https://github.com/EndlessPixel-Studio/FakePlayer-CE/commit/f13688370b1dda47d16b3243ee14172295f8afcf"
-    },
-    {
-      "sha": "6f22257",
+      "sha": "324350f",
       "login": "EndlessPixel",
       "name": "EndlessPixel",
-      "date": "2026-12-31T23:53:14Z",
-      "message": "ci(contributors): 数据更新后显式触发 Pages 部署",
-      "html_url": "https://github.com/EndlessPixel-Studio/FakePlayer-CE/commit/6f222575b84dc036cc0a3a30ba5bf9799158aabf"
+      "date": "2027-01-01T09:09:30Z",
+      "message": "Merge pull request #298 from MCForgeTitle123/fix/aichat-corpus-fingerprint",
+      "html_url": "https://github.com/EndlessPixel-Studio/FakePlayer-CE/commit/324350fa3f2aeb23698714f7d687a4bae65e7a93"
+    },
+    {
+      "sha": "80affc8",
+      "login": "EndlessPixel",
+      "name": "EndlessPixel",
+      "date": "2027-01-01T09:07:05Z",
+      "message": "Merge branch 'master' into fix/aichat-corpus-fingerprint",
+      "html_url": "https://github.com/EndlessPixel-Studio/FakePlayer-CE/commit/80affc8581b7b39973483226e78439cbdeccc685"
+    },
+    {
+      "sha": "75e0f34",
+      "login": "EndlessPixel",
+      "name": "EndlessPixel",
+      "date": "2027-01-01T09:07:00Z",
+      "message": "Merge pull request #297 from MCForgeTitle123/fix/internal-address-cas",
+      "html_url": "https://github.com/EndlessPixel-Studio/FakePlayer-CE/commit/75e0f34b893866437680f017ece24abfed9a8488"
+    },
+    {
+      "sha": "10df24b",
+      "login": "EndlessPixel",
+      "name": "EndlessPixel",
+      "date": "2027-01-01T09:04:34Z",
+      "message": "Merge branch 'master' into fix/proxy-batch-pending-limit",
+      "html_url": "https://github.com/EndlessPixel-Studio/FakePlayer-CE/commit/10df24b2dd61a003d6dddec1f63f97c6dda8bc38"
     }
   ],
   "contributors": [
@@ -1455,13 +1461,13 @@
       "is_bot": false,
       "avatar_url": "https://avatars.githubusercontent.com/u/181631300?v=4",
       "html_url": "https://github.com/EndlessPixel",
-      "contributions": 559,
-      "default_branch_commits": 621,
-      "share_percent": 54.4,
-      "commits_last_30d": 129,
-      "stats_commits": 559,
-      "additions": 134397,
-      "deletions": 85686,
+      "contributions": 561,
+      "default_branch_commits": 641,
+      "share_percent": 54.0,
+      "commits_last_30d": 148,
+      "stats_commits": 561,
+      "additions": 134512,
+      "deletions": 85760,
       "active_weeks": 19
     },
     {
@@ -1474,7 +1480,7 @@
       "html_url": "https://github.com/tanyaofei",
       "contributions": 292,
       "default_branch_commits": 300,
-      "share_percent": 28.4,
+      "share_percent": 28.1,
       "commits_last_30d": 0,
       "stats_commits": 292,
       "additions": 36499,
@@ -1489,14 +1495,14 @@
       "is_bot": false,
       "avatar_url": "https://avatars.githubusercontent.com/u/254048349?v=4",
       "html_url": "https://github.com/MCForgeTitle123",
-      "contributions": 52,
-      "default_branch_commits": 49,
-      "share_percent": 5.1,
-      "commits_last_30d": 35,
-      "stats_commits": 52,
-      "additions": 10907,
-      "deletions": 2973,
-      "active_weeks": 9
+      "contributions": 59,
+      "default_branch_commits": 56,
+      "share_percent": 5.7,
+      "commits_last_30d": 42,
+      "stats_commits": 59,
+      "additions": 12969,
+      "deletions": 3040,
+      "active_weeks": 10
     },
     {
       "rank": 4,
@@ -1508,7 +1514,7 @@
       "html_url": "https://github.com/apps/dependabot",
       "contributions": 43,
       "default_branch_commits": 43,
-      "share_percent": 4.2,
+      "share_percent": 4.1,
       "commits_last_30d": 12,
       "stats_commits": 43,
       "additions": 89,
@@ -1540,13 +1546,13 @@
       "is_bot": false,
       "avatar_url": "https://avatars.githubusercontent.com/u/167688912?v=4",
       "html_url": "https://github.com/lldxlzy",
-      "contributions": 22,
-      "default_branch_commits": 21,
-      "share_percent": 2.1,
-      "commits_last_30d": 18,
-      "stats_commits": 22,
-      "additions": 19337,
-      "deletions": 15679,
+      "contributions": 24,
+      "default_branch_commits": 23,
+      "share_percent": 2.3,
+      "commits_last_30d": 20,
+      "stats_commits": 24,
+      "additions": 21250,
+      "deletions": 15721,
       "active_weeks": 6
     },
     {
